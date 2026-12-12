@@ -1,0 +1,250 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1a1510;
+    color: #e0d0b0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    min-height: 100vh;
+    padding-bottom: 50px;
+    overflow-x: hidden;
+}
+
+header {
+    padding: 40px 20px;
+    background: linear-gradient(to bottom, #2a2015, #1a1510);
+}
+
+h1 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #d4af37;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.subtitle {
+    font-size: 0.8rem;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #8a7a60;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+.controls button {
+    background: transparent;
+    border: 1px solid #5a4a30;
+    color: #b8a070;
+    padding: 6px 16px;
+    margin: 0 5px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.85rem;
+    transition: 0.3s;
+}
+
+.controls button:hover {
+    background: #3a2a18;
+    color: #d4af37;
+    border-color: #d4af37;
+}
+
+.tree-container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 30px;
+    transform-origin: top center;
+    transition: transform 0.3s ease;
+}
+
+.generation {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.gen-title {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    color: #8a7a60;
+    font-weight: 600;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #2a2015;
+    border: 1px solid #4a3a25;
+    border-radius: 8px;
+    width: 120px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    border-color: #d4af37;
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+    filter: sepia(0.3) contrast(0.9);
+}
+
+.card-info {
+    padding: 10px 5px;
+    background: #221910;
+}
+
+.card-info h3 {
+    font-size: 0.95rem;
+    font-weight: normal;
+    color: #e0d0b0;
+    margin-bottom: 3px;
+}
+
+.card-info p {
+    font-size: 0.75rem;
+    color: #8a7a60;
+}
+
+.heart {
+    color: #8a5a40;
+    font-size: 1.2rem;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: #2a2015;
+    border: 1px solid #5a4a30;
+    border-radius: 10px;
+    padding: 30px;
+    width: 90%;
+    max-width: 400px;
+    text-align: left;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.7);
+}
+
+.close {
+    position: absolute;
+    top: 10px; right: 15px;
+    color: #8a7a60;
+    font-size: 24px;
+    cursor: pointer;
+    transition: 0.2s;
+    z-index: 10;
+}
+
+.close:hover { 
+    color: #d4af37; 
+}
+
+.modal-content h2 {
+    color: #d4af37;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+    font-weight: 600;
+}
+
+.modal-content p {
+    font-size: 0.95rem;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    color: #d1c0a0;
+}
+
+.modal-content ul {
+    list-style-position: inside;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    color: #b8a070;
+    line-height: 1.6;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.modal-buttons button {
+    flex: 1;
+    background: transparent;
+    border: 1px solid #5a4a30;
+    color: #e0d0b0;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.modal-buttons button:hover {
+    background: #3a2a18;
+    border-color: #d4af37;
+    color: #d4af37;
+}
+
+/* --- СТИЛИ ДЛЯ ОКНА С ФОТО --- */
+.photo-modal-content {
+    position: relative;
+    max-width: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo-modal-content h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.photo-modal-content img {
+    max-width: 100%;
+    max-height: 80vh;
+    border: 4px solid #2a2015;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.9);
+    display: block;
+}
+
+.photo-modal-content .close {
+    position: absolute;
+    top: -40px;
+    right: 0;
+    color: #d4af37;
+    font-size: 30px;
+    font-weight: bold;
+    text-shadow: 0 0 10px black;
+    cursor: pointer;
+}

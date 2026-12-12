@@ -1,0 +1,105 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Семейное Древо</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Семейное Древо</h1>
+        <p class="subtitle">АРХИВ ПАМЯТИ</p>
+        <div class="controls">
+            <button onclick="changeScale(0.1)">Приблизить</button>
+            <button onclick="changeScale(-0.1)">Отдалить</button>
+            <button onclick="resetScale()">Сброс</button>
+        </div>
+    </header>
+
+    <main class="tree-container">
+        <!-- I ПОКОЛЕНИЕ -->
+        <div class="generation">
+            <p class="gen-title">I ПОКОЛЕНИЕ</p>
+            <div class="row">
+                <div class="card" onclick="openModal('alexey')">
+                    <img src="images/alexey.jpg" alt="Алексей">
+                    <div class="card-info">
+                        <h3>Алексей</h3>
+                        <p>1947</p>
+                    </div>
+                </div>
+                <div class="heart">♥</div>
+                <div class="card" onclick="openModal('galina')">
+                    <img src="images/galina.jpg" alt="Галина">
+                    <div class="card-info">
+                        <h3>Галина</h3>
+                        <p>1947</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- II ПОКОЛЕНИЕ -->
+        <div class="generation">
+            <p class="gen-title">II ПОКОЛЕНИЕ</p>
+            <div class="row">
+                <div class="card" onclick="openModal('natalya')">
+                    <img src="images/natalya.jpg" alt="Наталья">
+                    <div class="card-info">
+                        <h3>Наталья</h3>
+                        <p>1983</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- III ПОКОЛЕНИЕ -->
+        <div class="generation">
+            <p class="gen-title">III ПОКОЛЕНИЕ</p>
+            <div class="row">
+                <div class="card" onclick="openModal('polina')">
+                    <img src="images/polina.jpg" alt="Полина">
+                    <div class="card-info">
+                        <h3>Полина</h3>
+                        <p>2009</p>
+                    </div>
+                </div>
+                <div class="card" onclick="openModal('arseniy')">
+                    <img src="images/arseniy.jpg" alt="Арсений">
+                    <div class="card-info">
+                        <h3>Арсений</h3>
+                        <p>2012</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- МОДАЛЬНОЕ ОКНО (Информация о человеке) -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title">Имя</h2>
+            <p id="modal-desc">Описание...</p>
+            <ul id="modal-list"></ul>
+            <div class="modal-buttons">
+                <button id="photo-btn">Фото</button>
+                <button id="full-bio-btn">Полная биография &rarr;</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- МОДАЛЬНОЕ ОКНО (Просмотр фото) -->
+    <div id="photo-modal" class="modal">
+        <div class="photo-modal-content">
+            <span class="close" onclick="closePhotoModal()">&times;</span>
+            <h2 id="photo-title" style="color: #d4af37; margin-bottom: 15px; text-align: center; font-weight: 600;">Фото</h2>
+            <img id="large-photo" src="" alt="Фото">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
