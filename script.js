@@ -1,39 +1,39 @@
-﻿// База данных с информацией о родственниках
+// База данных с информацией о родственниках (БЕЗ папки images/)
 const familyData = {
     'alexey': {
         title: 'Алексей Михайлович Кононенко',
         desc: 'Основатель рода. Родился в 1947 году.',
         list: ['Жил и учился в ст. Сергиевской', 'Поженился в 23 года на Галине', 'Мастер на все руки'],
         bioLink: 'bio_alexey.html',
-        photoLink: 'images/alexey.jpg'
+        photoLink: 'alexey.jpg' 
     },
     'galina': {
         title: 'Галина Леонидовна Кононенко',
         desc: 'Хранительница очага. Родилась в 1947 году.',
         list: ['Училась в СОШ № 6', 'Вышла замуж в 23 года', 'Любимая бабушка'],
         bioLink: 'bio_galina.html',
-        photoLink: 'images/galina.jpg'
+        photoLink: 'galina.jpg'
     },
     'natalya': {
         title: 'Назина Наталья Алексеевна',
         desc: 'Мама. Родилась в 1983 году.',
         list: ['Родилась в г. Кореновске', 'Училась на бухгалтера', 'Живет в ст. Сергиевской'],
         bioLink: 'bio_natalya.html',
-        photoLink: 'images/natalya.jpg'
+        photoLink: 'natalya.jpg'
     },
     'polina': {
         title: 'Назина Полина Викторовна',
         desc: 'Родилась в 2009 году.',
         list: ['Студентка-программист', 'Училась в СОШ № 6', 'Увлекается маникюром и ресницами'],
         bioLink: 'bio_polina.html',
-        photoLink: 'images/polina.jpg'
+        photoLink: 'polina.jpg'
     },
     'arseniy': {
         title: 'Назин Арсений Викторович',
         desc: 'Родился в 2012 году.',
         list: ['Ученик 9 класса СОШ № 6', 'Увлекается видеоиграми'],
         bioLink: 'bio_arseniy.html',
-        photoLink: 'images/arseniy.jpg'
+        photoLink: 'arseniy.jpg'
     }
 };
 
@@ -66,7 +66,6 @@ function openModal(personId) {
     photoBtn.onclick = function() {
         closeModal(); 
         
-        // Вставляем ФИО в заголовок над фото
         document.getElementById('photo-title').innerText = 'Фото: ' + data.title;
         document.getElementById('large-photo').src = data.photoLink;
         document.getElementById('photo-modal').style.display = 'flex';
