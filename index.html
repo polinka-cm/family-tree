@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
@@ -24,7 +24,8 @@
             <p class="gen-title">I ПОКОЛЕНИЕ</p>
             <div class="row">
                 <div class="card" onclick="openModal('alexey')">
-                    <img src="images/alexey.jpg" alt="Алексей">
+                    <!-- БЕЗ папки images/ -->
+                    <img src="alexey.jpg" alt="Алексей">
                     <div class="card-info">
                         <h3>Алексей</h3>
                         <p>1947</p>
@@ -32,7 +33,7 @@
                 </div>
                 <div class="heart">♥</div>
                 <div class="card" onclick="openModal('galina')">
-                    <img src="images/galina.jpg" alt="Галина">
+                    <img src="galina.jpg" alt="Галина">
                     <div class="card-info">
                         <h3>Галина</h3>
                         <p>1947</p>
@@ -46,7 +47,7 @@
             <p class="gen-title">II ПОКОЛЕНИЕ</p>
             <div class="row">
                 <div class="card" onclick="openModal('natalya')">
-                    <img src="images/natalya.jpg" alt="Наталья">
+                    <img src="natalya.jpg" alt="Наталья">
                     <div class="card-info">
                         <h3>Наталья</h3>
                         <p>1983</p>
@@ -60,14 +61,14 @@
             <p class="gen-title">III ПОКОЛЕНИЕ</p>
             <div class="row">
                 <div class="card" onclick="openModal('polina')">
-                    <img src="images/polina.jpg" alt="Полина">
+                    <img src="polina.jpg" alt="Полина">
                     <div class="card-info">
                         <h3>Полина</h3>
                         <p>2009</p>
                     </div>
                 </div>
                 <div class="card" onclick="openModal('arseniy')">
-                    <img src="images/arseniy.jpg" alt="Арсений">
+                    <img src="arseniy.jpg" alt="Арсений">
                     <div class="card-info">
                         <h3>Арсений</h3>
                         <p>2012</p>
@@ -96,6 +97,7 @@
         <div class="photo-modal-content">
             <span class="close" onclick="closePhotoModal()">&times;</span>
             <h2 id="photo-title" style="color: #d4af37; margin-bottom: 15px; text-align: center; font-weight: 600;">Фото</h2>
+            <!-- Сюда скрипт подставит картинку -->
             <img id="large-photo" src="" alt="Фото">
         </div>
     </div>
